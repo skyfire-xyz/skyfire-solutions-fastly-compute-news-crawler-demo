@@ -4,7 +4,11 @@ import { useEffect, useState } from "react"
 import { zodResolver } from "@hookform/resolvers/zod"
 import axios from "axios"
 import { useForm, useWatch } from "react-hook-form"
-import { z } from "zod"
+
+import {
+  searchFormSchema,
+  type SearchFormValues,
+} from "@/lib/search-form-schema"
 import { Button } from "@/components/ui/button"
 import {
   Form,
@@ -27,17 +31,6 @@ interface SearchBarProps {
   skyfireKyaToken?: string
   onFastlyUrlChange?: (url: string) => void
 }
-
-// Define the form schema with Zod
-const searchFormSchema = z.object({
-  url: z
-    .string()
-    .min(1, "URL is required")
-    .url("Invalid URL format")
-    .regex(/^https?:\/\//, "URL must start with http:// or https://"),
-})
-
-type SearchFormValues = z.infer<typeof searchFormSchema>
 
 interface Suggestion {
   url: string
