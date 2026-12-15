@@ -5,6 +5,7 @@ export const searchFormSchema = z.object({
     .string()
     .trim()
     .min(1, "URL is required")
+    .regex(/^https?:\/\//, "Invalid URL format")
     .pipe(z.url({ protocol: /^https?$/, error: "Invalid URL format" })),
 })
 
