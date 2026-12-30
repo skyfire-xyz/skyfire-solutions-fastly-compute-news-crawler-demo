@@ -15,7 +15,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@crawlee/cheerio": "3.18.2",
+    "@crawlee/cheerio": "4.0.2",
     "convict": "6.2.5",
     "cors": "2.8.6",
     "dotenv": "16.4.5",
@@ -27,7 +27,7 @@
     "@types/express": "5.0.6",
     "@types/node": "20.14.10",
     "concurrently": "8.2.2",
-    "nodemon": "3.1.14",
+    "nodemon": "3.1.15",
     "rimraf": "6.1.6",
     "typescript": "5.5.3"
   }
